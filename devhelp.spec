@@ -11,10 +11,10 @@
 Summary:	API documentation browser for developers
 Name:		devhelp
 Version:	43.0
-Release:	9
+Release:	10
 License:	GPLv2+
 Group:		Development/Other
-Url:		https://live.gnome.org/devhelp
+Url:		https://wiki.gnome.org/Apps/Devhelp
 Source0:	https://ftp.acc.umu.se/pub/GNOME/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:  appstream-util
